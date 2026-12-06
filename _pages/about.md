@@ -37,13 +37,14 @@ redirect_from:
 </div>
 
 <div class="past-work">
-  <h2 class="section-title">Experience &amp; Past Events</h2>
+  <h2 class="section-title">Experience &amp; Highlights</h2>
   <ul class="event-list">
-    <li><strong>Applied Scientist II Intern, <a href="https://www.amazon.science/" class="group-link">Amazon Science</a> (May 2026 – Aug. 2026, Seattle, WA):</strong> Architected an autonomous multi-agent framework using LangGraph, AWS Bedrock, and frontier LLMs to automate complex human audit workflows. Deployed in shadow mode—reducing multi-week manual audits (300 customers/week) to 40 minutes with ~82% high-confidence alignment—alongside sandboxed prompt self-refinement and a bi-directional reconciliation agent. <span class="skill-badge">Agentic AI</span> <span class="skill-badge">LangGraph</span> <span class="skill-badge">LLMs</span> <span class="skill-badge">AWS Bedrock</span></li>
-    <li><strong>Applied Scientist II Intern, <a href="https://www.amazon.science/" class="group-link">Amazon Science</a> (June 2025 – Sep. 2025, Bellevue, WA):</strong> Improved map anomaly detection F1 score by 6% over the production baseline by designing a novel Graph Masked Autoencoder framework, and delivered a scalable map validation pipeline and prototype Anomaly Detection AI Agent fusing satellite image tokens (Vector Quantization) with road network data (Graph Attention Networks). <span class="skill-badge">Multimodal Fusion</span> <span class="skill-badge">GNNs</span> <span class="skill-badge">Anomaly Detection</span></li>
-    <li><strong>Research Scientist Intern, <a href="https://www.ornl.gov/" class="group-link">Oak Ridge National Laboratory</a> (Mar. 2025 – May 2025, Oak Ridge, TN):</strong> Achieved a 4.7% average improvement in geospatial forecasting super-resolution over the baseline ViT model with a novel Diffusion Model, and enhanced the ORBIT 3.0 Foundation model for fine-scale capture across downstream scientific tasks. <span class="skill-badge">Diffusion Models</span> <span class="skill-badge">Foundation Models</span> <span class="skill-badge">Super-Resolution</span></li>
+    <li><strong>Applied Scientist II Intern, <a href="https://www.amazon.science/" class="group-link">Amazon Science</a> (Summer 2026, Seattle, WA):</strong> Worked on autonomous multi-agent workflows, prompt self-refinement, and reconciliation agents for audit automation. <span class="skill-badge">Agentic AI</span> <span class="skill-badge">LLMs</span></li>
+    <li><strong>Applied Scientist II Intern, <a href="https://www.amazon.science/" class="group-link">Amazon Science</a> (Summer 2025, Bellevue, WA):</strong> Built graph self-supervised and multimodal fusion methods for geospatial map anomaly detection. <span class="skill-badge">Multimodal Fusion</span> <span class="skill-badge">GNNs</span></li>
+    <li><strong>Research Scientist Intern, <a href="https://www.ornl.gov/" class="group-link">Oak Ridge National Laboratory</a> (Spring 2025, Oak Ridge, TN):</strong> Developed diffusion-based super-resolution and generative AI enhancements for Earth system foundation models. <span class="skill-badge">Diffusion Models</span> <span class="skill-badge">Foundation Models</span></li>
     <li><strong>Past Research Focus:</strong> Investigated spatial pattern mining and regional co-location discovery with statistical significance guarantees. <span class="skill-badge">Pattern Mining</span> <span class="skill-badge">Spatial Stats</span></li>
   </ul>
+  <p>See my <a href="/cv/" class="group-link">CV</a> for full experience details and technical skills.</p>
 </div>
 
 <div class="past-work">

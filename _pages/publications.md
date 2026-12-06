@@ -9,6 +9,11 @@ author_profile: true
   <h2 class="year">2025</h2>
   <ul class="paper-list">
     <li class="paper">
+      <span class="title">Towards <b>Surrogate Models</b> with Hybrid <b>Spatial Neural Networks</b>: A Summary of Results.</span>
+      <span class="authors">Shengya Zhang, Arun Sharma, Majid Farhadloo, Mingzhou Yang, Ruolei Zeng, <ins>Subhankar Ghosh</ins>, Yao Zhang, Mu Hong, Licheng Liu, David Mulla, Shashi Shekhar.</span>
+      <span class="venue">In Proceedings of the 8th ACM SIGSPATIAL International Workshop on Geospatial Simulation (GeoSim '25), 2025. <a href="https://dl.acm.org/doi/10.1145/3764921.3770153" class="paper-link">Paper</a></span>
+    </li>
+    <li class="paper">
       <span class="title">Towards Physics-informed <b>Diffusion</b> for <b>Anomaly Detection</b> in Trajectories: A Summary of Results.</span>
       <span class="authors">Arun Sharma, Mingzhou Yang, Majid Farhadloo, <ins>Subhankar Ghosh</ins>, Bharat Jayaprakash, Shashi Shekhar.</span>
       <span class="venue">In Proceedings of the 2nd ACM SIGSPATIAL International Workshop on Geospatial Anomaly Detection (GeoAnomalies '25), 2025. <a href="https://dl.acm.org/doi/10.1145/3764914.3770595" class="paper-link">Paper</a></span>

@@ -8,7 +8,12 @@ author_profile: true
 <div class="publications">
   <h2 class="year">2025</h2>
   <ul class="paper-list">
-  <li class="paper">
+    <li class="paper">
+      <span class="title">Towards Physics-informed <b>Diffusion</b> for <b>Anomaly Detection</b> in Trajectories: A Summary of Results.</span>
+      <span class="authors">Arun Sharma, Mingzhou Yang, Majid Farhadloo, <ins>Subhankar Ghosh</ins>, Bharat Jayaprakash, Shashi Shekhar.</span>
+      <span class="venue">In Proceedings of the 2nd ACM SIGSPATIAL International Workshop on Geospatial Anomaly Detection (GeoAnomalies '25), 2025. <a href="https://dl.acm.org/doi/10.1145/3764914.3770595" class="paper-link">Paper</a></span>
+    </li>
+    <li class="paper">
       <span class="title">Building Machine Learning Challenges for <b>Anomaly Detection</b> in Science</span>
       <span class="authors">Elizabeth G. Campolongo, Yuan-Tang Chou, Ekaterina Govorkova, Wahid Bhimji, Wei-Lun Chao, Chris Harris, Shih-Chieh Hsu, Hilmar Lapp, Mark S. Neubauer, Josephine Namayanja, Aneesh Subramanian, Philip Harris, Advaith Anand, David E. Carlyn, <ins>Subhankar Ghosh</ins>, Christopher Lawrence, Eric Moreno, Ryan Raikman, Jiaman Wu, Ziheng Zhang.</span>
       <span class="venue">Under Review at Nature Communications (2025). <a href="https://arxiv.org/abs/2503.02112" class="paper-link">Paper</a></span>
@@ -17,6 +22,11 @@ author_profile: true
       <span class="title">Climate smart computing: A perspective</span>
       <span class="authors">Mingzhou Yang, Bharat Jayaprakash, <ins>Subhankar Ghosh</ins>, Hyeonjung Tari Jung, Matthew Eagon, William F Northrop, Shashi Shekhar.</span>
       <span class="venue">In Pervasive and Mobile Computing (2025). <a href="https://www.sciencedirect.com/science/article/pii/S1574119225000082" class="paper-link">Paper</a></span>
+    </li>
+    <li class="paper">
+      <span class="title">Spatial Distribution-Shift Aware Knowledge-Guided Machine Learning.</span>
+      <span class="authors">Arun Sharma, Majid Farhadloo, Mingzhou Yang, Ruolei Zeng, <ins>Subhankar Ghosh</ins>, Shashi Shekhar.</span>
+      <span class="venue">arXiv preprint arXiv:2502.14840 (2025). <a href="https://arxiv.org/abs/2502.14840" class="paper-link">Paper</a></span>
     </li>
   </ul>
 

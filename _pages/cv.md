@@ -12,7 +12,7 @@ redirect_from:
 ## Education
 
 **University of Minnesota - Twin Cities** — *Minneapolis, MN*
-* **Ph.D. in Computer Science & Engineering** (Expected Dec. 2027)
+* **Ph.D. in Computer Science & Engineering** (Expected 2027)
 * **M.S. in Computer Science & Engineering** (2022)
 
 ---

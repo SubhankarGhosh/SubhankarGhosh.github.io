@@ -31,7 +31,7 @@ redirect_from:
 
 <div class="advisors-work-section">
   
-  <p>I am a <strong>Computer Science Ph.D. candidate</strong> at the <strong><a href="https://www.cs.umn.edu/" class="group-link">University of Minnesota, Twin Cities</a></strong> (Expected Dec. 2027).</p>
+  <p>I am a <strong>Computer Science Ph.D. candidate</strong> at the <strong><a href="https://www.cs.umn.edu/" class="group-link">University of Minnesota, Twin Cities</a></strong> (Expected 2027).</p>
   <p>I am advised by <strong><a href="https://www-users.cse.umn.edu/~shekhar/" class="group-link">Professor Shashi Shekhar</a></strong> and am a member of the <strong><a href="http://www.spatial.cs.umn.edu/" class="group-link">Spatial Computing Research Group</a></strong>. I also work with <strong><a href="https://www.colorado.edu/atoc/aneesh-subramanian-hehimhis" class="group-link">Professor Aneesh Subramanian</a></strong>.</p>
   <p>I am a Graduate Assistant at <strong><a href="https://iharp.umbc.edu/people/" class="group-link">iHARP</a></strong>, where we aim to reduce uncertainty in geospatial forecasting using generative and multimodal AI.</p>
 </div>

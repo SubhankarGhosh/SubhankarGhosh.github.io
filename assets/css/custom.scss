@@ -281,6 +281,156 @@ a.advisor-link, a.group-link, a.work-link {
   }
 }
 
+// CV page
+.cv-page {
+  .section-title {
+    margin-top: 2em;
+    margin-bottom: 1em;
+
+    &:first-child {
+      margin-top: 0.5em;
+    }
+  }
+
+  .cv-card {
+    margin-bottom: 1.25em;
+    padding: 1.2em;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    &.cv-card--upcoming {
+      background-color: #f8fafc;
+    }
+  }
+
+  .cv-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.25em 1em;
+    margin-bottom: 0.25em;
+  }
+
+  .cv-card__org {
+    font-size: 1.05em;
+    font-weight: 600;
+    color: #1a202c;
+
+    a {
+      color: #1a202c;
+      text-decoration: none;
+
+      &:hover {
+        color: #0066cc;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .cv-card__location {
+    font-weight: 400;
+    font-style: italic;
+    color: #4a5568;
+    font-size: 0.95em;
+  }
+
+  .cv-card__date {
+    font-size: 0.85em;
+    font-weight: 500;
+    color: #4a5568;
+    background-color: #edf2f7;
+    border: 1px solid #e2e8f0;
+    border-radius: 9999px;
+    padding: 0.2em 0.65em;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .cv-card__role {
+    font-size: 0.95em;
+    font-style: italic;
+    color: #0066cc;
+    font-weight: 500;
+    margin-bottom: 0.6em;
+  }
+
+  .cv-list {
+    margin: 0.4em 0 0 0;
+    padding-left: 1.3em;
+    list-style-type: disc;
+
+    li {
+      font-size: 0.95em;
+      line-height: 1.6;
+      color: #2d3748;
+      margin-bottom: 0.45em;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .cv-edu-list {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0.5em 0 0 0;
+
+    li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.25em 1em;
+      padding: 0.35em 0;
+      font-size: 0.98em;
+      color: #2d3748;
+      border-top: 1px solid #f1f5f9;
+
+      &:first-child {
+        border-top: none;
+        padding-top: 0;
+      }
+
+      &:last-child {
+        padding-bottom: 0;
+      }
+    }
+  }
+
+  .cv-skills-list {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+
+    li {
+      font-size: 0.95em;
+      line-height: 1.6;
+      color: #2d3748;
+      padding: 0.45em 0;
+      border-top: 1px solid #f1f5f9;
+
+      &:first-child {
+        border-top: none;
+        padding-top: 0;
+      }
+
+      &:last-child {
+        padding-bottom: 0;
+      }
+    }
+  }
+}
+
 // Additional override for any potential top-level wrappers
 .page__hero, .page__hero--overlay {
   margin-bottom: 0 !important;

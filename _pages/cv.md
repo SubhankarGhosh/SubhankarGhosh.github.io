@@ -3,6 +3,7 @@ layout: archive
 title: "CV"
 permalink: /cv/
 author_profile: true
+hide_title: true
 redirect_from:
   - /resume
 ---
@@ -13,8 +14,7 @@ redirect_from:
   <h2 class="section-title">Education</h2>
   <div class="cv-card">
     <div class="cv-card__header">
-      <span class="cv-card__org"><a href="https://www.cs.umn.edu/">University of Minnesota - Twin Cities</a></span>
-      <span class="cv-card__location">Minneapolis, MN</span>
+      <span class="cv-card__org"><a href="https://www.cs.umn.edu/">University of Minnesota - Twin Cities</a> <span class="cv-card__location">— Minneapolis, MN</span></span>
     </div>
     <ul class="cv-edu-list">
       <li>

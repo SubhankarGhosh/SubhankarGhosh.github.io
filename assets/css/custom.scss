@@ -288,7 +288,7 @@ a.advisor-link, a.group-link, a.work-link {
     margin-bottom: 1em;
 
     &:first-child {
-      margin-top: 0.5em;
+      margin-top: 0;
     }
   }
 
@@ -383,7 +383,7 @@ a.advisor-link, a.group-link, a.work-link {
   .cv-edu-list {
     list-style-type: none;
     padding-left: 0;
-    margin: 0.5em 0 0 0;
+    margin: 0.6em 0 0 0;
 
     li {
       display: flex;
@@ -391,15 +391,10 @@ a.advisor-link, a.group-link, a.work-link {
       align-items: baseline;
       flex-wrap: wrap;
       gap: 0.25em 1em;
-      padding: 0.35em 0;
+      padding: 0.5em 0;
       font-size: 0.98em;
       color: #2d3748;
       border-top: 1px solid #f1f5f9;
-
-      &:first-child {
-        border-top: none;
-        padding-top: 0;
-      }
 
       &:last-child {
         padding-bottom: 0;

@@ -12,7 +12,8 @@ redirect_from:
 <style>
   .skill-badge {
     display: inline-block;
-    padding: 0.2em 0.5em;
+    padding: 0.22em 0.55em;
+    margin: 0.15em 0.15em 0.15em 0;
     line-height: 1;
     font-size: 0.8em;
     font-weight: 500;
@@ -36,18 +37,18 @@ redirect_from:
   <p>I am a Graduate Assistant at <strong><a href="https://iharp.umbc.edu/people/" class="group-link">iHARP</a></strong>, where we aim to reduce uncertainty in geospatial forecasting using generative and multimodal AI.</p>
 </div>
 
-<div class="past-work">
+<div class="upcoming-section">
   <h2 class="section-title">Upcoming Events</h2>
   <ul class="event-list">
-    <li><strong>Applied Scientist Intern, <a href="https://www.microsoft.com/" class="group-link">Microsoft</a> (Redmond, WA):</strong> Will join Microsoft AI Experiences to develop multi-agent systems for Agentic Commerce, automating product discovery and reasoning workflows. <span class="skill-badge">Agentic AI</span> <span class="skill-badge">Multi-Agent Systems</span></li>
+    <li><strong>Applied Scientist Intern, <a href="https://www.microsoft.com/" class="group-link">Microsoft</a> (2027, Redmond, WA):</strong> Will join Microsoft AI Experiences to develop multi-agent systems for Agentic Commerce, automating product discovery and reasoning workflows. <span class="skill-badge">Agentic AI</span> <span class="skill-badge">Multi-Agent Systems</span> <span class="skill-badge">LLMs</span> <span class="skill-badge">Recommender Systems</span> <span class="skill-badge">Reasoning</span></li>
   </ul>
 </div>
 
 <div class="past-work">
   <h2 class="section-title">Experience &amp; Highlights</h2>
   <ul class="event-list">
-    <li><strong>Applied Scientist II Intern, <a href="https://www.amazon.science/" class="group-link">Amazon Science</a> (Summer 2026, Seattle, WA):</strong> Worked on autonomous multi-agent workflows, prompt self-refinement, and reconciliation agents for audit automation. <span class="skill-badge">Agentic AI</span> <span class="skill-badge">LLMs</span></li>
-    <li><strong>Applied Scientist II Intern, <a href="https://www.amazon.science/" class="group-link">Amazon Science</a> (Summer 2025, Bellevue, WA):</strong> Built graph self-supervised and multimodal fusion methods for geospatial map anomaly detection. <span class="skill-badge">Multimodal Fusion</span> <span class="skill-badge">GNNs</span></li>
+    <li><strong>Applied Scientist II Intern, <a href="https://www.amazon.science/" class="group-link">Amazon Science</a> (Summer 2026, Seattle, WA):</strong> Worked on autonomous multi-agent workflows, prompt self-refinement, and reconciliation agents for audit automation. <span class="skill-badge">Agentic AI</span> <span class="skill-badge">LLMs</span> <span class="skill-badge">LangGraph</span> <span class="skill-badge">AWS Bedrock</span></li>
+    <li><strong>Applied Scientist II Intern, <a href="https://www.amazon.science/" class="group-link">Amazon Science</a> (Summer 2025, Bellevue, WA):</strong> Built graph self-supervised and multimodal fusion methods for geospatial map anomaly detection. <span class="skill-badge">Multimodal Fusion</span> <span class="skill-badge">GNNs</span> <span class="skill-badge">Anomaly Detection</span> <span class="skill-badge">Self-Supervised Learning</span></li>
     <li><strong>Research Scientist Intern, <a href="https://www.ornl.gov/" class="group-link">Oak Ridge National Laboratory</a> (Spring 2025, Oak Ridge, TN):</strong> Developed diffusion-based super-resolution and generative AI enhancements for Earth system foundation models. <span class="skill-badge">Diffusion Models</span> <span class="skill-badge">Foundation Models</span></li>
     <li><strong>Past Research Focus:</strong> Investigated spatial pattern mining and regional co-location discovery with statistical significance guarantees. <span class="skill-badge">Pattern Mining</span> <span class="skill-badge">Spatial Stats</span></li>
   </ul>
@@ -66,12 +67,12 @@ redirect_from:
 <div class="project-section">
   <h2 class="section-title">Research Interests &amp; Current Work</h2>
   <ul class="project-list">
-    <li><i class="fas fa-desktop"></i> <strong>Agentic reasoning &amp; test-time scaling:</strong> Multi-step tool planning with Monte Carlo Tree Search (MCTS), pruning heuristics, and dual-feedback reward modeling <span class="skill-badge">Agentic AI</span> <span class="skill-badge">MCTS</span></li>
+    <li><i class="fas fa-desktop"></i> <strong>Agentic reasoning &amp; test-time scaling:</strong> Multi-step tool planning with Monte Carlo Tree Search (MCTS), pruning heuristics, and dual-feedback reward modeling <span class="skill-badge">Agentic AI</span> <span class="skill-badge">MCTS</span> <span class="skill-badge">Test-Time Scaling</span></li>
     <li><i class="fas fa-code-branch"></i> <strong>Agent evaluation, observability &amp; guardrails:</strong> Automated CI benchmarking, distributed trace observability, LLM-as-a-Judge critics, and semantic routing guardrails <span class="skill-badge">LLM-as-a-Judge</span> <span class="skill-badge">Observability</span></li>
-    <li><i class="fas fa-robot"></i> <strong>Multimodal recommendation &amp; VLM agents:</strong> Stateful vision-language agents with hierarchical belief-state memory, cross-modal retrieval, and hallucination auditing <span class="skill-badge">VLMs</span> <span class="skill-badge">Multimodal RAG</span></li>
+    <li><i class="fas fa-robot"></i> <strong>Multimodal recommendation &amp; VLM agents:</strong> Stateful vision-language agents with hierarchical belief-state memory, cross-modal retrieval, and hallucination auditing <span class="skill-badge">VLMs</span> <span class="skill-badge">Multimodal RAG</span> <span class="skill-badge">Recommender Systems</span></li>
     <li><i class="fas fa-book"></i> <strong>Temporal knowledge grounding:</strong> Hybrid semantic and episodic knowledge graphs for long-horizon conversational state and retrieval <span class="skill-badge">Knowledge Graphs</span> <span class="skill-badge">RAG</span></li>
     <li><i class="fas fa-chart-line"></i> <strong>Spatio-temporal generative modeling &amp; fusion:</strong> Conditional flow matching and diffusion models for multimodal geospatial data fusion and forecasting <span class="skill-badge">Flow Matching</span> <span class="skill-badge">Diffusion Models</span></li>
     <li><i class="fas fa-exclamation-triangle"></i> <strong>Scalable anomaly detection:</strong> Self-supervised graph representation learning and multimodal fusion for complex spatial and scientific systems <span class="skill-badge">GNNs</span> <span class="skill-badge">Anomaly Detection</span></li>
-    <li><i class="fas fa-microchip"></i> <strong>Model optimization &amp; efficiency:</strong> Quantization, pruning, and distributed training/inference for foundation models <span class="skill-badge">Model Optimization</span></li>
+    <li><i class="fas fa-microchip"></i> <strong>Model optimization &amp; efficiency:</strong> Quantization, pruning, and distributed training/inference for foundation models <span class="skill-badge">Model Optimization</span> <span class="skill-badge">Quantization</span> <span class="skill-badge">Distributed Training</span></li>
   </ul>
 </div>

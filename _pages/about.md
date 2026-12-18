@@ -9,23 +9,6 @@ redirect_from:
   - /about.html
 ---
 
-<style>
-  .skill-badge {
-    display: inline-block;
-    padding: 0.22em 0.55em;
-    margin: 0.15em 0.15em 0.15em 0;
-    line-height: 1;
-    font-size: 0.8em;
-    font-weight: 500;
-    color: #4a5568;
-    background-color: #edf2f7;
-    border-radius: 9999px;
-    vertical-align: middle;
-    border: 1px solid #e2e8f0;
-  }
-
-</style>
-
 <div class="intro-section">
   <h2 class="intro-heading custom-intro">Hi there! I'm Subhankar</h2>
 </div>

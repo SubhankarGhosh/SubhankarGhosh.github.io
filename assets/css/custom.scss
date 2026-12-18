@@ -197,9 +197,11 @@ a.advisor-link, a.group-link, a.work-link {
   }
 
   .year {
+    font-size: 1.5em;
+    font-weight: 600;
     border-bottom: 1px solid #cbd5e1;
     color: #1a202c;
-    padding-bottom: 0.3em;
+    padding-bottom: 0.4em;
     margin-top: 2.5em;
 
     &:first-child {
@@ -243,6 +245,7 @@ a.advisor-link, a.group-link, a.work-link {
 
   .authors {
     display: block;
+    font-size: 1em;
     font-style: normal;
     color: #4a5568;
     line-height: 1.6;
@@ -267,7 +270,7 @@ a.advisor-link, a.group-link, a.work-link {
   .paper-link {
     display: inline-block;
     padding: 0.25em 0.8em;
-    font-size: 0.85em;
+    font-size: 0.88em;
     font-style: normal;
     background-color: #ebf8ff;
     color: #3182ce;
@@ -344,17 +347,17 @@ a.advisor-link, a.group-link, a.work-link {
     font-weight: 400;
     font-style: italic;
     color: #4a5568;
-    font-size: 0.95em;
+    font-size: 0.9em;
   }
 
   .cv-card__date {
-    font-size: 0.85em;
+    font-size: 0.8em;
     font-weight: 500;
     color: #4a5568;
     background-color: #edf2f7;
     border: 1px solid #e2e8f0;
     border-radius: 9999px;
-    padding: 0.2em 0.65em;
+    padding: 0.22em 0.65em;
     line-height: 1.2;
     white-space: nowrap;
   }
@@ -373,7 +376,7 @@ a.advisor-link, a.group-link, a.work-link {
     list-style-type: disc;
 
     li {
-      font-size: 0.95em;
+      font-size: 1em;
       line-height: 1.6;
       color: #2d3748;
       margin-bottom: 0.45em;
@@ -397,8 +400,9 @@ a.advisor-link, a.group-link, a.work-link {
       flex-wrap: wrap;
       gap: 0.25em 1em;
       padding: 0.5em 0 0.5em 1.25em;
-      font-size: 0.96em;
+      font-size: 1em;
       font-weight: 500;
+      line-height: 1.6;
       color: #2d3748;
       border-top: 1px solid #f1f5f9;
 
@@ -421,7 +425,7 @@ a.advisor-link, a.group-link, a.work-link {
     margin: 0;
 
     li {
-      font-size: 0.95em;
+      font-size: 1em;
       line-height: 1.6;
       color: #2d3748;
       padding: 0.45em 0;
@@ -437,6 +441,20 @@ a.advisor-link, a.group-link, a.work-link {
       }
     }
   }
+}
+
+.skill-badge {
+  display: inline-block;
+  padding: 0.22em 0.55em;
+  margin: 0.15em 0.15em 0.15em 0;
+  line-height: 1;
+  font-size: 0.8em;
+  font-weight: 500;
+  color: #4a5568;
+  background-color: #edf2f7;
+  border-radius: 9999px;
+  vertical-align: middle;
+  border: 1px solid #e2e8f0;
 }
 
 // Align Home (.page) content width with Archive pages (/publications/, /cv/)

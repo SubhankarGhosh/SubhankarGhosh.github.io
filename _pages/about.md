@@ -37,6 +37,13 @@ redirect_from:
 </div>
 
 <div class="past-work">
+  <h2 class="section-title">Upcoming Events</h2>
+  <ul class="event-list">
+    <li><strong>Applied Scientist Intern, <a href="https://www.microsoft.com/" class="group-link">Microsoft</a> (Redmond, WA):</strong> Will join Microsoft AI Experiences to develop multi-agent systems for Agentic Commerce, automating product discovery and reasoning workflows. <span class="skill-badge">Agentic AI</span> <span class="skill-badge">Multi-Agent Systems</span></li>
+  </ul>
+</div>
+
+<div class="past-work">
   <h2 class="section-title">Experience &amp; Highlights</h2>
   <ul class="event-list">
     <li><strong>Applied Scientist II Intern, <a href="https://www.amazon.science/" class="group-link">Amazon Science</a> (Summer 2026, Seattle, WA):</strong> Worked on autonomous multi-agent workflows, prompt self-refinement, and reconciliation agents for audit automation. <span class="skill-badge">Agentic AI</span> <span class="skill-badge">LLMs</span></li>

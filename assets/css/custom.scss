@@ -198,9 +198,13 @@ a.advisor-link, a.group-link, a.work-link {
 
   .year {
     border-bottom: 1px solid #cbd5e1;
-    color: #2d3748;
+    color: #1a202c;
     padding-bottom: 0.3em;
     margin-top: 2.5em;
+
+    &:first-child {
+      margin-top: 0;
+    }
   }
 
   .paper-list {
@@ -214,7 +218,7 @@ a.advisor-link, a.group-link, a.work-link {
     background-color: #ffffff;
     border: 1px solid #e2e8f0;
     box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-    border-radius: 6px;
+    border-radius: 8px;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 
     &:hover {
@@ -433,6 +437,19 @@ a.advisor-link, a.group-link, a.work-link {
       }
     }
   }
+}
+
+// Align Home (.page) content width with Archive pages (/publications/, /cv/)
+@media (min-width: 57.8125em) {
+  .page {
+    padding-right: 0;
+  }
+}
+
+// Active sidebar navigation link
+.author__urls li.is-active a {
+  color: #0066cc;
+  font-weight: 600;
 }
 
 // Additional override for any potential top-level wrappers

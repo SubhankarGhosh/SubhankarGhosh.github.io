@@ -14,7 +14,7 @@ redirect_from:
   <h2 class="section-title">Education</h2>
   <div class="cv-card">
     <div class="cv-card__header">
-      <span class="cv-card__org"><a href="https://www.cs.umn.edu/">University of Minnesota - Twin Cities</a> <span class="cv-card__location">— Minneapolis, MN</span></span>
+      <span class="cv-card__org"><a href="https://www.cs.umn.edu/">University of Minnesota - Twin Cities</a> <span class="cv-card__location">· Minneapolis, MN</span></span>
     </div>
     <ul class="cv-edu-list">
       <li>
@@ -32,7 +32,7 @@ redirect_from:
 
   <div class="cv-card cv-card--upcoming">
     <div class="cv-card__header">
-      <span class="cv-card__org"><a href="https://www.microsoft.com/">Microsoft</a> <span class="cv-card__location">— Redmond, WA, USA</span></span>
+      <span class="cv-card__org"><a href="https://www.microsoft.com/">Microsoft</a> <span class="cv-card__location">· Redmond, WA, USA</span></span>
       <span class="cv-card__date">Incoming · 2027</span>
     </div>
     <div class="cv-card__role">Applied Scientist Intern · Microsoft AI Experiences</div>
@@ -43,7 +43,7 @@ redirect_from:
 
   <div class="cv-card">
     <div class="cv-card__header">
-      <span class="cv-card__org"><a href="https://www.amazon.science/">Amazon Science</a> <span class="cv-card__location">— Seattle, WA, USA</span></span>
+      <span class="cv-card__org"><a href="https://www.amazon.science/">Amazon Science</a> <span class="cv-card__location">· Seattle, WA, USA</span></span>
       <span class="cv-card__date">May 2026 – Aug. 2026</span>
     </div>
     <div class="cv-card__role">Applied Scientist II Intern</div>
@@ -57,7 +57,7 @@ redirect_from:
 
   <div class="cv-card">
     <div class="cv-card__header">
-      <span class="cv-card__org"><a href="https://www.amazon.science/">Amazon Science</a> <span class="cv-card__location">— Bellevue, WA, USA</span></span>
+      <span class="cv-card__org"><a href="https://www.amazon.science/">Amazon Science</a> <span class="cv-card__location">· Bellevue, WA, USA</span></span>
       <span class="cv-card__date">June 2025 – Sep. 2025</span>
     </div>
     <div class="cv-card__role">Applied Scientist II Intern</div>
@@ -69,7 +69,7 @@ redirect_from:
 
   <div class="cv-card">
     <div class="cv-card__header">
-      <span class="cv-card__org"><a href="https://www.ornl.gov/">Oak Ridge National Laboratory</a> <span class="cv-card__location">— Oak Ridge, TN, USA</span></span>
+      <span class="cv-card__org"><a href="https://www.ornl.gov/">Oak Ridge National Laboratory</a> <span class="cv-card__location">· Oak Ridge, TN, USA</span></span>
       <span class="cv-card__date">Mar. 2025 – May 2025</span>
     </div>
     <div class="cv-card__role">Research Scientist Intern</div>
@@ -81,7 +81,7 @@ redirect_from:
 
   <div class="cv-card">
     <div class="cv-card__header">
-      <span class="cv-card__org"><a href="https://www.oracle.com/">Oracle</a> <span class="cv-card__location">— Bangalore, India</span></span>
+      <span class="cv-card__org"><a href="https://www.oracle.com/">Oracle</a> <span class="cv-card__location">· Bangalore, India</span></span>
       <span class="cv-card__date">Aug. 2015 – May 2017</span>
     </div>
     <div class="cv-card__role">Software Engineer</div>

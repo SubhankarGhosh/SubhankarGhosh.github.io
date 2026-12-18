@@ -18,11 +18,11 @@ redirect_from:
     </div>
     <ul class="cv-edu-list">
       <li>
-        <span><strong>Ph.D. in Computer Science &amp; Engineering</strong></span>
+        <span>Ph.D. in Computer Science &amp; Engineering</span>
         <span class="cv-card__date">Expected 2027</span>
       </li>
       <li>
-        <span><strong>M.S. in Computer Science &amp; Engineering</strong></span>
+        <span>M.S. in Computer Science &amp; Engineering</span>
         <span class="cv-card__date">2022</span>
       </li>
     </ul>

@@ -386,15 +386,24 @@ a.advisor-link, a.group-link, a.work-link {
     margin: 0.6em 0 0 0;
 
     li {
+      position: relative;
       display: flex;
       justify-content: space-between;
       align-items: baseline;
       flex-wrap: wrap;
       gap: 0.25em 1em;
-      padding: 0.5em 0;
-      font-size: 0.98em;
+      padding: 0.5em 0 0.5em 1.25em;
+      font-size: 0.96em;
+      font-weight: 500;
       color: #2d3748;
       border-top: 1px solid #f1f5f9;
+
+      &::before {
+        content: "•";
+        position: absolute;
+        left: 0.3em;
+        color: #4a5568;
+      }
 
       &:last-child {
         padding-bottom: 0;

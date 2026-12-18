@@ -13,7 +13,7 @@ redirect_from:
   <h2 class="section-title">Education</h2>
   <div class="cv-card">
     <div class="cv-card__header">
-      <span class="cv-card__org">University of Minnesota - Twin Cities</span>
+      <span class="cv-card__org"><a href="https://www.cs.umn.edu/">University of Minnesota - Twin Cities</a></span>
       <span class="cv-card__location">Minneapolis, MN</span>
     </div>
     <ul class="cv-edu-list">
@@ -81,7 +81,7 @@ redirect_from:
 
   <div class="cv-card">
     <div class="cv-card__header">
-      <span class="cv-card__org">Oracle <span class="cv-card__location">— Bangalore, India</span></span>
+      <span class="cv-card__org"><a href="https://www.oracle.com/">Oracle</a> <span class="cv-card__location">— Bangalore, India</span></span>
       <span class="cv-card__date">Aug. 2015 – May 2017</span>
     </div>
     <div class="cv-card__role">Software Engineer</div>

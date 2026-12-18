@@ -52,7 +52,6 @@ redirect_from:
     <li><strong>Research Scientist Intern, <a href="https://www.ornl.gov/" class="group-link">Oak Ridge National Laboratory</a> (Spring 2025, Oak Ridge, TN):</strong> Developed diffusion-based super-resolution and generative AI enhancements for Earth system foundation models. <span class="skill-badge">Diffusion Models</span> <span class="skill-badge">Foundation Models</span></li>
     <li><strong>Past Research Focus:</strong> Investigated spatial pattern mining and regional co-location discovery with statistical significance guarantees. <span class="skill-badge">Pattern Mining</span> <span class="skill-badge">Spatial Stats</span></li>
   </ul>
-  <p>See my <a href="/cv/" class="group-link">CV</a> for full experience details and technical skills.</p>
 </div>
 
 <div class="past-work">

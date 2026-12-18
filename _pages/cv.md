@@ -94,10 +94,10 @@ redirect_from:
   <div class="cv-card">
     <ul class="cv-skills-list">
       <li><strong>Languages:</strong> Python, Java, C/C++, SQL, Bash</li>
-      <li><strong>ML Frameworks &amp; Libraries:</strong> PyTorch (FSDP, DeepSpeed), Hugging Face, PyG, LangGraph, LlamaIndex, AutoGen, Ollama, Streamlit, CLIP</li>
-      <li><strong>Generative &amp; Agentic AI:</strong> Transformers, VLMs, Diffusion Models, Flow Matching, State Space Models (Mamba), MoE, RAG, RLHF/DPO, MCTS, LLM-as-a-Judge, Knowledge Graphs</li>
-      <li><strong>Core ML &amp; Architectures:</strong> Self-Supervised Learning, Model Optimization (Quantization, Pruning), GNNs, Two-Tower Models, Audio/Video Understanding, Uncertainty Quantification</li>
-      <li><strong>MLOps, Data &amp; Cloud:</strong> Docker, Kubernetes, Kubeflow/Airflow, Triton, ONNX, OpenTelemetry, Vector Databases (Qdrant), Spark, AWS/GCP</li>
+      <li><strong>ML Frameworks &amp; Libraries:</strong> PyTorch (FSDP, DeepSpeed), Hugging Face, PyG, LangGraph, LangChain, LlamaIndex, AutoGen, CLIP</li>
+      <li><strong>Generative &amp; Agentic AI:</strong> Transformers, VLMs, Diffusion Models, Flow Matching, MoE, Multi-Agent Systems, Test-Time Scaling, Guardrails, RAG, RLHF/DPO, MCTS, LLM-as-a-Judge, Knowledge Graphs</li>
+      <li><strong>Core ML &amp; Architectures:</strong> Self-Supervised Learning, Model Optimization (Quantization, Pruning), GNNs, Recommender Systems (Two-Tower, Multimodal), Uncertainty Quantification</li>
+      <li><strong>MLOps, Data &amp; Cloud:</strong> Docker, Kubernetes, Kubeflow/Airflow, Triton, ONNX, OpenTelemetry/OpenInference, Weights &amp; Biases, Vector Databases (Qdrant), Spark, AWS (Bedrock), GCP</li>
     </ul>
   </div>
 </div>

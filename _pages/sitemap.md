@@ -14,6 +14,6 @@ hide_title: true
   <ul class="event-list">
     <li><a href="{{ base_path }}/" class="group-link">Home (About)</a></li>
     <li><a href="{{ base_path }}/publications/" class="group-link">Publications</a></li>
-    <li><a href="{{ base_path }}/cv/" class="group-link">CV</a></li>
+    <li><a href="{{ base_path }}/cv/" class="group-link">Resume</a></li>
   </ul>
 </div>

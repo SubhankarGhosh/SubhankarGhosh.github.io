@@ -35,7 +35,7 @@ redirect_from:
       <span class="cv-card__org"><a href="https://www.microsoft.com/">Microsoft</a> <span class="cv-card__location">· Redmond, WA, USA</span></span>
       <span class="cv-card__date">Incoming · 2027</span>
     </div>
-    <div class="cv-card__role">Applied Scientist Intern · Microsoft AI Experiences</div>
+    <div class="cv-card__role">Applied Scientist Intern</div>
     <ul class="cv-list">
       <li>Joining Microsoft AI Experiences to develop multi-agent systems for Agentic Commerce, automating product discovery and reasoning workflows.</li>
     </ul>

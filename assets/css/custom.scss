@@ -333,6 +333,9 @@ a.advisor-link, a.group-link, a.work-link {
     color: #1a202c;
 
     a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4em;
       color: #0066cc;
       text-decoration: none;
 
@@ -360,6 +363,13 @@ a.advisor-link, a.group-link, a.work-link {
         color: #c74634;
       }
     }
+  }
+
+  .cv-card__logo {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
   }
 
   .cv-card__location {

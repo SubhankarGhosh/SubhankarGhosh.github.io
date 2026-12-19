@@ -14,7 +14,7 @@ redirect_from:
   <h2 class="section-title">Education</h2>
   <div class="cv-card">
     <div class="cv-card__header">
-      <span class="cv-card__org"><a href="https://www.cs.umn.edu/">University of Minnesota - Twin Cities</a> <span class="cv-card__location">· Minneapolis, MN</span></span>
+      <span class="cv-card__org"><a href="https://cse.umn.edu/cs">University of Minnesota - Twin Cities</a> <span class="cv-card__location">· Minneapolis, USA</span></span>
     </div>
     <ul class="cv-edu-list">
       <li>

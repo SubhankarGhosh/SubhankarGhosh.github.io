@@ -12,3 +12,6 @@ node_modules/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Local audit checklist
+SITE_AUDIT_TODO.md

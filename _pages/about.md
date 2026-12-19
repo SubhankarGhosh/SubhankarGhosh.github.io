@@ -15,8 +15,8 @@ redirect_from:
 
 <div class="advisors-work-section">
   
-  <p>I am a <strong>Computer Science Ph.D. candidate</strong> at the <strong><a href="https://www.cs.umn.edu/" class="group-link">University of Minnesota, Twin Cities</a></strong> (Expected 2027).</p>
-  <p>I am advised by <strong><a href="https://www-users.cse.umn.edu/~shekhar/" class="group-link">Professor Shashi Shekhar</a></strong> and am a member of the <strong><a href="http://www.spatial.cs.umn.edu/" class="group-link">Spatial Computing Research Group</a></strong>. I also work with <strong><a href="https://www.colorado.edu/atoc/aneesh-subramanian-hehimhis" class="group-link">Professor Aneesh Subramanian</a></strong>.</p>
+  <p>I am a <strong>Computer Science Ph.D. candidate</strong> at the <strong><a href="https://cse.umn.edu/cs" class="group-link">University of Minnesota, Twin Cities</a></strong> (Expected 2027).</p>
+  <p>I am advised by <strong><a href="https://www-users.cse.umn.edu/~shekhar/" class="group-link">Professor Shashi Shekhar</a></strong> and am a member of the <strong><a href="https://www.spatial.cs.umn.edu/" class="group-link">Spatial Computing Research Group</a></strong>. I also work with <strong><a href="https://www.colorado.edu/atoc/aneesh-subramanian-hehimhis" class="group-link">Professor Aneesh Subramanian</a></strong>.</p>
   <p>I am a Graduate Assistant at <strong><a href="https://iharp.umbc.edu/people/" class="group-link">iHARP</a></strong>, where we aim to reduce uncertainty in geospatial forecasting using generative and multimodal AI.</p>
 </div>
 
@@ -40,7 +40,7 @@ redirect_from:
 <div class="past-work">
   <h2 class="section-title">Academic Service &amp; Reviewing</h2>
   <ul class="event-list">
-    <li><strong>Student Organizer:</strong> <a href="https://www.nsfhdr.org/mlchallenge-y2" class="group-link">Scientific Modeling Out-of-Distribution (Scientific-Mood) ML Challenge</a> and Workshop (2025). <span class="skill-badge">Scientific ML</span> <span class="skill-badge">OOD Generalization</span></li>
+    <li><strong>Student Organizer:</strong> <a href="https://hdr-ecosystem.github.io/y2-challenge-webpage/" class="group-link">Scientific Modeling Out-of-Distribution (Scientific-Mood) ML Challenge</a> and Workshop (2025). <span class="skill-badge">Scientific ML</span> <span class="skill-badge">OOD Generalization</span></li>
     <li><strong>Student Co-organizer:</strong> <a href="https://hdr-ecosystem.github.io/hdr-ad-challenge-webpage/" class="group-link">Pan-HDR Machine Learning Challenge on Anomaly Detection</a> (2024) and <a href="https://hdr-ecosystem.github.io/hdr-ad-challenge-webpage/aaai-workshop2024.html" class="group-link">AAAI Workshop on Anomaly Detection in Scientific Domains</a> (<a href="https://arxiv.org/abs/2503.02112" class="group-link">Pre-print</a>). <span class="skill-badge">Anomaly Detection</span></li>
     <li><strong>Reviewer:</strong> SIGKDD, ACM SIGSPATIAL, SIAM Data Mining (SDM), IJGIS, SSTD, and Geoinformatica.</li>
   </ul>

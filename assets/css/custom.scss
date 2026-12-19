@@ -333,12 +333,31 @@ a.advisor-link, a.group-link, a.work-link {
     color: #1a202c;
 
     a {
-      color: #1a202c;
+      color: #0066cc;
       text-decoration: none;
 
       &:hover {
-        color: #0066cc;
         text-decoration: underline;
+      }
+
+      &.cv-org--umn {
+        color: #7a0019;
+      }
+
+      &.cv-org--microsoft {
+        color: #0078d4;
+      }
+
+      &.cv-org--amazon {
+        color: #c26b00;
+      }
+
+      &.cv-org--ornl {
+        color: #007934;
+      }
+
+      &.cv-org--oracle {
+        color: #c74634;
       }
     }
   }
@@ -365,7 +384,7 @@ a.advisor-link, a.group-link, a.work-link {
   .cv-card__role {
     font-size: 0.95em;
     font-style: italic;
-    color: #0066cc;
+    color: #4a5568;
     font-weight: 500;
     margin-bottom: 0.6em;
   }

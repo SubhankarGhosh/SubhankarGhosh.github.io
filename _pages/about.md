@@ -12,14 +12,19 @@ redirect_from:
 {% include base_path %}
 
 <div class="home-page">
-  <div class="intro-section">
+  <div class="hero-card">
     <h2 class="intro-heading custom-intro">Hi there! I'm Subhankar</h2>
-  </div>
-
-  <div class="advisors-work-section">
-    <p>I am a <strong>Computer Science Ph.D. candidate</strong> at the <strong><a href="https://cse.umn.edu/cs" class="group-link">University of Minnesota, Twin Cities</a></strong> (Expected 2027).</p>
-    <p>I am advised by <strong><a href="https://www-users.cse.umn.edu/~shekhar/" class="group-link">Professor Shashi Shekhar</a></strong> and am a member of the <strong><a href="https://www.spatial.cs.umn.edu/" class="group-link">Spatial Computing Research Group</a></strong>. I also work with <strong><a href="https://www.colorado.edu/atoc/aneesh-subramanian-hehimhis" class="group-link">Professor Aneesh Subramanian</a></strong>.</p>
-    <p>I am a Graduate Assistant at <strong><a href="https://iharp.umbc.edu/people/" class="group-link">iHARP</a></strong>, where we aim to reduce uncertainty in geospatial forecasting using generative and multimodal AI.</p>
+    <p>I'm a <strong>Computer Science Ph.D. candidate</strong> at the <a href="https://cse.umn.edu/cs" class="group-link">University of Minnesota - Twin Cities</a> (Expected 2027), advised by <a href="https://www-users.cse.umn.edu/~shekhar/" class="group-link">Professor Shashi Shekhar</a> in the <a href="https://www.spatial.cs.umn.edu/" class="group-link">Spatial Computing Research Group</a>, and collaborating with <a href="https://www.colorado.edu/atoc/aneesh-subramanian-hehimhis" class="group-link">Professor Aneesh Subramanian</a>.</p>
+    <p>My research focuses on <strong>agentic, multimodal, and generative AI</strong>, spanning multi-agent reasoning and evaluation to uncertainty-aware geospatial forecasting at <a href="https://iharp.umbc.edu/people/" class="group-link">iHARP</a>.</p>
+    <div class="hero-card__footer">
+      <div class="hero-card__pills">
+        <span class="skill-badge">Agentic AI</span>
+        <span class="skill-badge">Multimodal AI</span>
+        <span class="skill-badge">Generative AI</span>
+        <span class="skill-badge">Recommender Systems</span>
+      </div>
+      <div class="availability-note"><span class="availability-dot" aria-hidden="true"></span>Exploring 2027 full-time Applied &amp; Research Scientist roles</div>
+    </div>
   </div>
 
   <h2 class="section-title">Upcoming Events</h2>

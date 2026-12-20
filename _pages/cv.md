@@ -37,7 +37,7 @@ redirect_from:
     </div>
     <div class="cv-card__role">Applied Scientist Intern</div>
     <ul class="cv-list">
-      <li>Joining Microsoft AI Experiences to develop multi-agent systems for Agentic Commerce, automating product discovery and reasoning workflows.</li>
+      <li>Joining Microsoft AI Content, Commerce, &amp; Monetization (CCM) to develop multi-agent systems for Agentic Commerce, automating product discovery and reasoning workflows.</li>
     </ul>
   </div>
 

@@ -34,7 +34,7 @@ redirect_from:
       <span class="cv-card__date">Incoming · 2027</span>
     </div>
     <div class="cv-card__role">Applied Scientist Intern</div>
-    <p class="home-item-text">Joining Microsoft AI Experiences to develop multi-agent systems for Agentic Commerce, automating product discovery and reasoning workflows.</p>
+    <p class="home-item-text">Joining Microsoft AI Content, Commerce, &amp; Monetization (CCM) to develop multi-agent systems for Agentic Commerce, automating product discovery and reasoning workflows.</p>
     <div class="badge-row">
       <span class="skill-badge">Agentic AI</span>
       <span class="skill-badge">Multi-Agent Systems</span>

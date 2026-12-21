@@ -75,7 +75,7 @@ redirect_from:
     <div class="cv-card__role">Research Scientist Intern</div>
     <ul class="cv-list">
       <li>Achieved a 4.7% average improvement in geospatial forecasting super-resolution over the baseline ViT model by designing a novel Diffusion Model.</li>
-      <li>Enhanced the ORBIT 3.0 Foundation model's ability to capture fine-scale details by implementing an end-to-end Generative AI system and integrating it with other downstream tasks.</li>
+      <li>Implemented an end-to-end Generative AI system, integrating it with other downstream tasks.</li>
     </ul>
   </div>
 

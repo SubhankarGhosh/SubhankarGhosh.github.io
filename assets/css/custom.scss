@@ -705,24 +705,19 @@ a.advisor-link, a.group-link, a.work-link {
   }
 }
 
-// Active sidebar navigation link
-.author__urls li.is-active a {
-  color: #0066cc;
-  font-weight: 600;
-
-  i {
-    color: #0066cc;
-  }
-}
-
-// Sidebar icon colors & Resume CTA pill
+// Sidebar icon colors & active-page nav pill
 .author__urls {
   .fa-map-marker {
     color: #64748b;
   }
 
-  .fa-envelope {
+  .fa-envelope,
+  .fa-home {
     color: #475569;
+  }
+
+  .fa-file-alt {
+    color: #0066cc;
   }
 
   .fa-book {
@@ -741,49 +736,42 @@ a.advisor-link, a.group-link, a.work-link {
     color: #00ccbb;
   }
 
-  li.sidebar-resume-item {
-    margin-bottom: 0.45em;
+  li.sidebar-nav-item {
+    margin-bottom: 0.2em;
 
     a {
       display: inline-flex;
       align-items: center;
       gap: 0.35em;
-      padding: 0.32em 0.7em 0.32em 0.55em;
-      background-color: #eff6ff;
-      border: 1px solid #bfdbfe;
+      margin-bottom: 0;
+      padding: 0.28em 0.65em 0.28em 0.5em;
+      border: 1px solid transparent;
       border-radius: 6px;
-      color: #0066cc;
-      font-weight: 600;
       transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 
       @media (min-width: 57.8125em) {
-        margin-left: -0.55em;
-      }
-
-      i {
-        color: #0066cc;
-        transition: color 0.2s ease;
+        margin-left: -0.5em;
       }
 
       &:hover {
-        background-color: #0066cc;
-        border-color: #0066cc;
-        color: #ffffff;
+        background-color: #f8fafc;
+        color: #0066cc;
         text-decoration: none;
-
-        i {
-          color: #ffffff;
-        }
       }
     }
 
+    &.sidebar-resume-item a {
+      font-weight: 600;
+    }
+
     &.is-active a {
-      background-color: #0066cc;
-      border-color: #0066cc;
-      color: #ffffff;
+      background-color: #eff6ff;
+      border-color: #bfdbfe;
+      color: #0066cc;
+      font-weight: 600;
 
       i {
-        color: #ffffff;
+        color: #0066cc;
       }
     }
   }

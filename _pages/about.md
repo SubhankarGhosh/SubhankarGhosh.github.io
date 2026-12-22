@@ -56,6 +56,7 @@ redirect_from:
         <p class="home-item-text">Worked on autonomous multi-agent workflows, prompt self-refinement, and reconciliation agents for audit automation.</p>
         <div class="badge-row">
           <span class="skill-badge">Agentic AI</span>
+          <span class="skill-badge">Multi-Agent Systems</span>
           <span class="skill-badge">LLMs</span>
           <span class="skill-badge">LangGraph</span>
           <span class="skill-badge">Reasoning</span>

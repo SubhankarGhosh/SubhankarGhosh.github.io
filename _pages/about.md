@@ -85,6 +85,7 @@ redirect_from:
         <div class="badge-row">
           <span class="skill-badge">Diffusion Models</span>
           <span class="skill-badge">Foundation Models</span>
+          <span class="skill-badge">Computer Vision</span>
         </div>
       </li>
       <li>

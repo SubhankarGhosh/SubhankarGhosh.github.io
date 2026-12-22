@@ -58,7 +58,7 @@ redirect_from:
           <span class="skill-badge">Agentic AI</span>
           <span class="skill-badge">LLMs</span>
           <span class="skill-badge">LangGraph</span>
-          <span class="skill-badge">AWS Bedrock</span>
+          <span class="skill-badge">Reasoning</span>
         </div>
       </li>
       <li>

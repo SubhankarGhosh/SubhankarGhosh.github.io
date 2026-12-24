@@ -1,6 +1,14 @@
 ---
 ---
 // Global resets
+html {
+  font-size: 16px;
+
+  @media (min-width: 48em) {
+    font-size: 16px;
+  }
+}
+
 body, html, #page-wrapper, .page__content, .page__inner-wrap, #main, .wrapper, .initial-content, .archive, .archive__item, .archive__subtitle {
   margin-top: 0 !important;
   padding-top: 0 !important;
@@ -448,8 +456,8 @@ a.advisor-link, a.group-link, a.work-link {
 
   .cv-card__logo {
     display: inline-block;
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
     object-fit: contain;
     vertical-align: -0.18em;
     margin-right: 0.4em;

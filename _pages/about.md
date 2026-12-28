@@ -54,6 +54,7 @@ redirect_from:
         </div>
         <div class="cv-card__role">Applied Scientist II Intern</div>
         <p class="home-item-text">Worked on autonomous multi-agent workflows, prompt self-refinement, and reconciliation agents for audit automation.</p>
+        <p class="home-item-impact"><strong>Impact:</strong> Cut multi-week manual audits (300 customers/week) to 40 min with ~82% high-confidence alignment.</p>
         <div class="badge-row">
           <span class="skill-badge">Agentic AI</span>
           <span class="skill-badge">Multi-Agent Systems</span>
@@ -69,6 +70,7 @@ redirect_from:
         </div>
         <div class="cv-card__role">Applied Scientist II Intern</div>
         <p class="home-item-text">Built graph self-supervised and multimodal fusion methods for geospatial map anomaly detection.</p>
+        <p class="home-item-impact"><strong>Impact:</strong> Improved map anomaly detection F1 score by 6% over the production baseline.</p>
         <div class="badge-row">
           <span class="skill-badge">Multimodal AI</span>
           <span class="skill-badge">GNNs</span>

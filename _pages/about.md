@@ -93,6 +93,14 @@ redirect_from:
       </li>
       <li>
         <div class="cv-card__header">
+          <span class="cv-card__org"><a href="https://www.oracle.com/" class="cv-org--oracle"><img src="{{ base_path }}/images/logos/oracle.svg" alt="" class="cv-card__logo">Oracle</a> <span class="cv-card__location">· Bangalore, India</span></span>
+          <span class="cv-card__date">2015 – 2017</span>
+        </div>
+        <div class="cv-card__role">Software Engineer</div>
+        <p class="home-item-text">Automated 150+ enterprise CRM flows, reducing manual testing time by 30%.</p>
+      </li>
+      <li>
+        <div class="cv-card__header">
           <span class="cv-card__org">Past Research Focus</span>
         </div>
         <p class="home-item-text">Investigated spatial pattern mining and regional co-location discovery with statistical significance guarantees.</p>

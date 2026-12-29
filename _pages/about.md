@@ -117,7 +117,7 @@ redirect_from:
       </li>
       <li>
         <div class="cv-card__header cv-card__header--top">
-          <span><strong>Student Co-organizer:</strong> <a href="https://hdr-ecosystem.github.io/hdr-ad-challenge-webpage/" class="group-link">Pan-HDR Machine Learning Challenge on Anomaly Detection</a> and <a href="https://hdr-ecosystem.github.io/hdr-ad-challenge-webpage/aaai-workshop2024.html" class="group-link">AAAI Workshop on Anomaly Detection in Scientific Domains</a> (<a href="https://arxiv.org/abs/2503.02112" class="group-link">Pre-print</a>)</span>
+          <span><strong>Student Co-Organizer:</strong> <a href="https://hdr-ecosystem.github.io/hdr-ad-challenge-webpage/" class="group-link">Pan-HDR Machine Learning Challenge on Anomaly Detection</a> and <a href="https://hdr-ecosystem.github.io/hdr-ad-challenge-webpage/aaai-workshop2024.html" class="group-link">AAAI Workshop on Anomaly Detection in Scientific Domains</a> (<a href="https://arxiv.org/abs/2503.02112" class="group-link">Preprint</a>)</span>
           <span class="cv-card__date">2024</span>
         </div>
         <div class="badge-row">

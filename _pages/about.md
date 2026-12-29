@@ -134,7 +134,7 @@ redirect_from:
   <div class="research-grid">
     <div class="research-card">
       <div class="research-card__title"><i class="fas fa-desktop"></i><span>Agentic reasoning, multi-agent systems &amp; alignment</span></div>
-      <p class="research-card__desc">Multi-step tool planning via Monte Carlo Tree Search (MCTS), adaptive prompt self-refinement, preference alignment (RLHF/DPO), and dual-feedback reward modeling.</p>
+      <p class="research-card__desc">Multi-step tool planning and efficient test-time scaling via Monte Carlo Tree Search (MCTS), adaptive prompt self-refinement, and preference alignment (RLHF/DPO).</p>
       <div class="badge-row">
         <span class="skill-badge">Agentic AI</span>
         <span class="skill-badge">Multi-Agent Systems</span>
@@ -146,7 +146,7 @@ redirect_from:
 
     <div class="research-card">
       <div class="research-card__title"><i class="fas fa-code-branch"></i><span>Agent evaluation, observability &amp; guardrails</span></div>
-      <p class="research-card__desc">Automated CI benchmarking, distributed trace observability, LLM-as-a-Judge critics, and semantic routing guardrails.</p>
+      <p class="research-card__desc">Automated CI benchmarking, distributed trace observability, LLM-as-a-Judge evaluation, and guardrails.</p>
       <div class="badge-row">
         <span class="skill-badge">LLM-as-a-Judge</span>
         <span class="skill-badge">Observability</span>
@@ -156,7 +156,7 @@ redirect_from:
 
     <div class="research-card">
       <div class="research-card__title"><i class="fas fa-robot"></i><span>Multimodal recommendation &amp; VLM agents</span></div>
-      <p class="research-card__desc">Stateful vision-language agents with hierarchical belief-state memory, cross-modal retrieval, and hallucination auditing.</p>
+      <p class="research-card__desc">Stateful vision-language agents with hierarchical belief-state memory, two-tower and cross-modal retrieval for recommendation, and groundedness verification.</p>
       <div class="badge-row">
         <span class="skill-badge">VLMs</span>
         <span class="skill-badge">Multimodal RAG</span>
@@ -175,12 +175,13 @@ redirect_from:
 
     <div class="research-card">
       <div class="research-card__title"><i class="fas fa-chart-line"></i><span>Spatio-temporal generative modeling &amp; fusion</span></div>
-      <p class="research-card__desc">Conditional flow matching, physics-informed diffusion, and uncertainty-aware modeling for multimodal geospatial data fusion and forecasting.</p>
+      <p class="research-card__desc">Conditional flow matching, physics-informed diffusion, and uncertainty-aware modeling for multimodal geospatial data fusion and forecasting under distribution shift.</p>
       <div class="badge-row">
         <span class="skill-badge">Flow Matching</span>
         <span class="skill-badge">Diffusion Models</span>
         <span class="skill-badge">Multimodal AI</span>
         <span class="skill-badge">Uncertainty Quantification</span>
+        <span class="skill-badge">OOD Generalization</span>
       </div>
     </div>
 
@@ -196,11 +197,12 @@ redirect_from:
 
     <div class="research-card research-card--wide">
       <div class="research-card__title"><i class="fas fa-microchip"></i><span>Model optimization &amp; efficiency</span></div>
-      <p class="research-card__desc">Quantization, pruning, and distributed training/inference for foundation models.</p>
+      <p class="research-card__desc">Quantization, pruning, speculative decoding, and KV-cache optimization for distributed training and low-latency foundation model inference.</p>
       <div class="badge-row">
         <span class="skill-badge">Model Optimization</span>
         <span class="skill-badge">Quantization</span>
         <span class="skill-badge">Distributed Training</span>
+        <span class="skill-badge">Inference Optimization</span>
       </div>
     </div>
   </div>

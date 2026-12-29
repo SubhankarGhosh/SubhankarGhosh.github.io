@@ -145,12 +145,14 @@ redirect_from:
     </div>
 
     <div class="research-card">
-      <div class="research-card__title"><i class="fas fa-code-branch"></i><span>Agent evaluation, observability &amp; guardrails</span></div>
-      <p class="research-card__desc">Automated CI benchmarking, distributed trace observability, LLM-as-a-Judge evaluation, and guardrails.</p>
+      <div class="research-card__title"><i class="fas fa-chart-line"></i><span>Spatio-temporal generative modeling &amp; fusion</span></div>
+      <p class="research-card__desc">Conditional flow matching, physics-informed diffusion, and uncertainty-aware modeling for multimodal geospatial data fusion and forecasting under distribution shift.</p>
       <div class="badge-row">
-        <span class="skill-badge">LLM-as-a-Judge</span>
-        <span class="skill-badge">Observability</span>
-        <span class="skill-badge">Guardrails</span>
+        <span class="skill-badge">Flow Matching</span>
+        <span class="skill-badge">Diffusion Models</span>
+        <span class="skill-badge">Multimodal AI</span>
+        <span class="skill-badge">Uncertainty Quantification</span>
+        <span class="skill-badge">OOD Generalization</span>
       </div>
     </div>
 
@@ -165,23 +167,21 @@ redirect_from:
     </div>
 
     <div class="research-card">
+      <div class="research-card__title"><i class="fas fa-code-branch"></i><span>Agent evaluation, observability &amp; guardrails</span></div>
+      <p class="research-card__desc">Automated CI benchmarking, distributed trace observability, LLM-as-a-Judge evaluation, and guardrails.</p>
+      <div class="badge-row">
+        <span class="skill-badge">LLM-as-a-Judge</span>
+        <span class="skill-badge">Observability</span>
+        <span class="skill-badge">Guardrails</span>
+      </div>
+    </div>
+
+    <div class="research-card">
       <div class="research-card__title"><i class="fas fa-book"></i><span>Temporal knowledge grounding</span></div>
       <p class="research-card__desc">Hybrid semantic and episodic knowledge graphs for long-horizon conversational state and retrieval.</p>
       <div class="badge-row">
         <span class="skill-badge">Knowledge Graphs</span>
         <span class="skill-badge">RAG</span>
-      </div>
-    </div>
-
-    <div class="research-card">
-      <div class="research-card__title"><i class="fas fa-chart-line"></i><span>Spatio-temporal generative modeling &amp; fusion</span></div>
-      <p class="research-card__desc">Conditional flow matching, physics-informed diffusion, and uncertainty-aware modeling for multimodal geospatial data fusion and forecasting under distribution shift.</p>
-      <div class="badge-row">
-        <span class="skill-badge">Flow Matching</span>
-        <span class="skill-badge">Diffusion Models</span>
-        <span class="skill-badge">Multimodal AI</span>
-        <span class="skill-badge">Uncertainty Quantification</span>
-        <span class="skill-badge">OOD Generalization</span>
       </div>
     </div>
 
@@ -197,7 +197,7 @@ redirect_from:
 
     <div class="research-card research-card--wide">
       <div class="research-card__title"><i class="fas fa-microchip"></i><span>Model optimization &amp; efficiency</span></div>
-      <p class="research-card__desc">Quantization, pruning, speculative decoding, and KV-cache optimization for distributed training and low-latency foundation model inference.</p>
+      <p class="research-card__desc">Quantization, pruning, speculative decoding, and KV-cache optimization for distributed training and low-latency inference.</p>
       <div class="badge-row">
         <span class="skill-badge">Model Optimization</span>
         <span class="skill-badge">Quantization</span>

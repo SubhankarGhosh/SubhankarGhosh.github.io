@@ -580,6 +580,12 @@ a.advisor-link, a.group-link, a.work-link {
   border-radius: 9999px;
   vertical-align: middle;
   border: 1px solid #cbd5e1;
+
+  &--highlight {
+    background-color: #eff6ff;
+    border-color: #bfdbfe;
+    color: #1e40af;
+  }
 }
 
 // Home page structured layout

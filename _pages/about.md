@@ -15,7 +15,7 @@ redirect_from:
   <div class="hero-card">
     <h2 class="intro-heading custom-intro">Hi there! I'm Subhankar</h2>
     <p>I'm a <strong>Computer Science Ph.D. candidate</strong> at the <a href="https://cse.umn.edu/cs" class="group-link">University of Minnesota - Twin Cities</a>, advised by <a href="https://www-users.cse.umn.edu/~shekhar/" class="group-link">Professor Shashi Shekhar</a> in the <a href="https://www.spatial.cs.umn.edu/" class="group-link">Spatial Computing Research Group</a>, and collaborating with <a href="https://www.colorado.edu/atoc/aneesh-subramanian-hehimhis" class="group-link">Professor Aneesh Subramanian</a>.</p>
-    <p>My research focuses on <strong>agentic, multimodal, and generative AI</strong>, spanning multi-agent reasoning and evaluation to uncertainty-aware geospatial forecasting at <a href="https://iharp.umbc.edu/people/" class="group-link">iHARP</a>.</p>
+    <p>My research focuses on <strong>agentic, multimodal, and generative AI</strong>, spanning multi-agent reasoning, evaluation, and agentic commerce to uncertainty-aware geospatial forecasting at <a href="https://iharp.umbc.edu/people/" class="group-link">iHARP</a>.</p>
     <div class="hero-card__footer">
       <div class="hero-card__pills">
         <span class="skill-badge">Agentic AI</span>
@@ -34,8 +34,9 @@ redirect_from:
       <span class="cv-card__date">Incoming · 2027</span>
     </div>
     <div class="cv-card__role">Applied Scientist Intern</div>
-    <p class="home-item-text">Joining Microsoft AI Content, Commerce, &amp; Monetization (CCM) to develop multi-agent systems for Agentic Commerce, automating product discovery and reasoning workflows.</p>
+    <p class="home-item-text">Joining Microsoft AI Content, Commerce, &amp; Monetization (CCM) to develop multi-agent systems for <strong>Agentic Commerce</strong>, automating product discovery and reasoning workflows.</p>
     <div class="badge-row">
+      <span class="skill-badge skill-badge--highlight">Agentic Commerce</span>
       <span class="skill-badge">Agentic AI</span>
       <span class="skill-badge">Multi-Agent Systems</span>
       <span class="skill-badge">LLMs</span>
